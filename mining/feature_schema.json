@@ -1,0 +1,380 @@
+{
+  "n_features": 35,
+  "groups": {
+    "cvss": [
+      "cvss_norm",
+      "severity_ord"
+    ],
+    "vector": [
+      "av_ord",
+      "ac_low",
+      "pr_ord",
+      "ui_required",
+      "conf_imp",
+      "integ_imp",
+      "avail_imp"
+    ],
+    "refs": [
+      "ref_count_norm",
+      "has_ref_patch",
+      "has_ref_vendor_advisory",
+      "has_ref_exploit",
+      "has_ref_third_party"
+    ],
+    "category": [
+      "cat_sql_injection",
+      "cat_cross_site_scripting",
+      "cat_path_traversal",
+      "cat_access_control_idor",
+      "cat_authentication_weakness",
+      "cat_command_injection",
+      "cat_code_injection",
+      "cat_insecure_deserialization",
+      "cat_ssrf",
+      "cat_unrestricted_file_upload"
+    ],
+    "text": [
+      "kw_unauthenticated",
+      "kw_authenticated",
+      "kw_remote",
+      "kw_wordpress_plugin",
+      "kw_na_through",
+      "kw_arbitrary_exec",
+      "kw_stored",
+      "kw_reflected",
+      "kw_version_range",
+      "kw_admin",
+      "desc_len_norm"
+    ]
+  },
+  "features": [
+    {
+      "name": "cvss_norm",
+      "group": "cvss",
+      "kind": "float",
+      "description": "CVSS v3 base score / 10",
+      "min": 0.19,
+      "max": 1.0
+    },
+    {
+      "name": "severity_ord",
+      "group": "cvss",
+      "kind": "float",
+      "description": "Severity band ordinal (Low=.25 ... Critical=1)",
+      "min": 0.25,
+      "max": 1.0
+    },
+    {
+      "name": "av_ord",
+      "group": "vector",
+      "kind": "float",
+      "description": "Attack vector: physical 0, local .33, adjacent .67, network 1",
+      "min": 0.0,
+      "max": 1.0
+    },
+    {
+      "name": "ac_low",
+      "group": "vector",
+      "kind": "binary",
+      "description": "1 if attack complexity is low",
+      "min": 0.0,
+      "max": 1.0
+    },
+    {
+      "name": "pr_ord",
+      "group": "vector",
+      "kind": "float",
+      "description": "Privileges required: none 0, low .5, high 1",
+      "min": 0.0,
+      "max": 1.0
+    },
+    {
+      "name": "ui_required",
+      "group": "vector",
+      "kind": "binary",
+      "description": "1 if user interaction is required",
+      "min": 0.0,
+      "max": 1.0
+    },
+    {
+      "name": "conf_imp",
+      "group": "vector",
+      "kind": "float",
+      "description": "Confidentiality impact N/L/H -> 0/.5/1",
+      "min": 0.0,
+      "max": 1.0
+    },
+    {
+      "name": "integ_imp",
+      "group": "vector",
+      "kind": "float",
+      "description": "Integrity impact N/L/H -> 0/.5/1",
+      "min": 0.0,
+      "max": 1.0
+    },
+    {
+      "name": "avail_imp",
+      "group": "vector",
+      "kind": "float",
+      "description": "Availability impact N/L/H -> 0/.5/1",
+      "min": 0.0,
+      "max": 1.0
+    },
+    {
+      "name": "ref_count_norm",
+      "group": "refs",
+      "kind": "float",
+      "description": "Public reference count, capped at 20, /20",
+      "min": 0.05,
+      "max": 1.0
+    },
+    {
+      "name": "has_ref_patch",
+      "group": "refs",
+      "kind": "binary",
+      "description": "1 if a reference is tagged 'patch'",
+      "min": 0.0,
+      "max": 1.0
+    },
+    {
+      "name": "has_ref_vendor_advisory",
+      "group": "refs",
+      "kind": "binary",
+      "description": "1 if a reference is tagged 'vendor-advisory'",
+      "min": 0.0,
+      "max": 1.0
+    },
+    {
+      "name": "has_ref_exploit",
+      "group": "refs",
+      "kind": "binary",
+      "description": "1 if a reference is tagged 'exploit'",
+      "min": 0.0,
+      "max": 1.0
+    },
+    {
+      "name": "has_ref_third_party",
+      "group": "refs",
+      "kind": "binary",
+      "description": "1 if a reference is tagged 'third-party-advisory'",
+      "min": 0.0,
+      "max": 1.0
+    },
+    {
+      "name": "cat_sql_injection",
+      "group": "category",
+      "kind": "binary",
+      "description": "1 if vulnerability type is SQL Injection",
+      "min": 0.0,
+      "max": 1.0
+    },
+    {
+      "name": "cat_cross_site_scripting",
+      "group": "category",
+      "kind": "binary",
+      "description": "1 if vulnerability type is Cross-Site Scripting",
+      "min": 0.0,
+      "max": 1.0
+    },
+    {
+      "name": "cat_path_traversal",
+      "group": "category",
+      "kind": "binary",
+      "description": "1 if vulnerability type is Path Traversal",
+      "min": 0.0,
+      "max": 1.0
+    },
+    {
+      "name": "cat_access_control_idor",
+      "group": "category",
+      "kind": "binary",
+      "description": "1 if vulnerability type is Access Control / IDOR",
+      "min": 0.0,
+      "max": 1.0
+    },
+    {
+      "name": "cat_authentication_weakness",
+      "group": "category",
+      "kind": "binary",
+      "description": "1 if vulnerability type is Authentication Weakness",
+      "min": 0.0,
+      "max": 1.0
+    },
+    {
+      "name": "cat_command_injection",
+      "group": "category",
+      "kind": "binary",
+      "description": "1 if vulnerability type is Command Injection",
+      "min": 0.0,
+      "max": 1.0
+    },
+    {
+      "name": "cat_code_injection",
+      "group": "category",
+      "kind": "binary",
+      "description": "1 if vulnerability type is Code Injection",
+      "min": 0.0,
+      "max": 1.0
+    },
+    {
+      "name": "cat_insecure_deserialization",
+      "group": "category",
+      "kind": "binary",
+      "description": "1 if vulnerability type is Insecure Deserialization",
+      "min": 0.0,
+      "max": 1.0
+    },
+    {
+      "name": "cat_ssrf",
+      "group": "category",
+      "kind": "binary",
+      "description": "1 if vulnerability type is SSRF",
+      "min": 0.0,
+      "max": 1.0
+    },
+    {
+      "name": "cat_unrestricted_file_upload",
+      "group": "category",
+      "kind": "binary",
+      "description": "1 if vulnerability type is Unrestricted File Upload",
+      "min": 0.0,
+      "max": 1.0
+    },
+    {
+      "name": "kw_unauthenticated",
+      "group": "text",
+      "kind": "binary",
+      "description": "description matches /unauthenticated/",
+      "min": 0.0,
+      "max": 1.0
+    },
+    {
+      "name": "kw_authenticated",
+      "group": "text",
+      "kind": "binary",
+      "description": "description matches /(?<!un)authenticated/",
+      "min": 0.0,
+      "max": 1.0
+    },
+    {
+      "name": "kw_remote",
+      "group": "text",
+      "kind": "binary",
+      "description": "description matches /\\bremote/",
+      "min": 0.0,
+      "max": 1.0
+    },
+    {
+      "name": "kw_wordpress_plugin",
+      "group": "text",
+      "kind": "binary",
+      "description": "description matches /wordpress|plugin/",
+      "min": 0.0,
+      "max": 1.0
+    },
+    {
+      "name": "kw_na_through",
+      "group": "text",
+      "kind": "binary",
+      "description": "description matches /n/a through/",
+      "min": 0.0,
+      "max": 1.0
+    },
+    {
+      "name": "kw_arbitrary_exec",
+      "group": "text",
+      "kind": "binary",
+      "description": "description matches /arbitrary (code|command)/",
+      "min": 0.0,
+      "max": 1.0
+    },
+    {
+      "name": "kw_stored",
+      "group": "text",
+      "kind": "binary",
+      "description": "description matches /\\bstored\\b/",
+      "min": 0.0,
+      "max": 1.0
+    },
+    {
+      "name": "kw_reflected",
+      "group": "text",
+      "kind": "binary",
+      "description": "description matches /\\breflected\\b/",
+      "min": 0.0,
+      "max": 1.0
+    },
+    {
+      "name": "kw_version_range",
+      "group": "text",
+      "kind": "binary",
+      "description": "description matches /\\b(before|prior to|through|and earlier|up to)\\b/",
+      "min": 0.0,
+      "max": 1.0
+    },
+    {
+      "name": "kw_admin",
+      "group": "text",
+      "kind": "binary",
+      "description": "description matches /\\badmin/",
+      "min": 0.0,
+      "max": 1.0
+    },
+    {
+      "name": "desc_len_norm",
+      "group": "text",
+      "kind": "float",
+      "description": "Description length / 400",
+      "min": 0.085,
+      "max": 1.0
+    }
+  ],
+  "label_encoding": {
+    "vulnerable": 1,
+    "non_vulnerable": 0
+  },
+  "recommended_default": [
+    "cvss_norm",
+    "severity_ord",
+    "av_ord",
+    "ac_low",
+    "pr_ord",
+    "ui_required",
+    "conf_imp",
+    "integ_imp",
+    "avail_imp",
+    "ref_count_norm",
+    "has_ref_patch",
+    "has_ref_vendor_advisory",
+    "has_ref_exploit",
+    "has_ref_third_party",
+    "cat_sql_injection",
+    "cat_cross_site_scripting",
+    "cat_path_traversal",
+    "cat_access_control_idor",
+    "cat_authentication_weakness",
+    "cat_command_injection",
+    "cat_code_injection",
+    "cat_insecure_deserialization",
+    "cat_ssrf",
+    "cat_unrestricted_file_upload"
+  ],
+  "optional_leaky": [
+    "kw_unauthenticated",
+    "kw_authenticated",
+    "kw_remote",
+    "kw_wordpress_plugin",
+    "kw_na_through",
+    "kw_arbitrary_exec",
+    "kw_stored",
+    "kw_reflected",
+    "kw_version_range",
+    "kw_admin",
+    "desc_len_norm"
+  ],
+  "notes": {
+    "recommended_default": "24 features: CVSS, attack-vector metrics, reference flags, one-hot category. Use as the base state vector.",
+    "optional_leaky": "11 keyword/length features from the description. They add accuracy partly through wording shortcuts (e.g. WordPress-plugin boilerplate appears only in non_vulnerable cases). Use for ablations, not as the default.",
+    "scaling": "All features are already in [0, 1]; no further scaling needed for an RL observation space (Box(0,1))."
+  }
+}

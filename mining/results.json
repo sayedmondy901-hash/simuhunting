@@ -1,0 +1,721 @@
+{
+  "n": 730,
+  "n_features": 35,
+  "groups": {
+    "cvss": 2,
+    "vector": 7,
+    "refs": 5,
+    "category": 10,
+    "text": 11
+  },
+  "cvss_by_label": {
+    "non_vulnerable": {
+      "mean": 7.18,
+      "median": 7.2,
+      "min": 1.9,
+      "max": 10.0
+    },
+    "vulnerable": {
+      "mean": 8.52,
+      "median": 9.0,
+      "min": 3.7,
+      "max": 10.0
+    }
+  },
+  "severity_by_label": {
+    "non_vulnerable": {
+      "Critical": 56,
+      "High": 154,
+      "Low": 10,
+      "Medium": 145
+    },
+    "vulnerable": {
+      "Critical": 183,
+      "High": 123,
+      "Low": 2,
+      "Medium": 57
+    }
+  },
+  "split_by_label": {
+    "non_vulnerable": {
+      "test": 56,
+      "train": 253,
+      "validation": 56
+    },
+    "vulnerable": {
+      "test": 56,
+      "train": 253,
+      "validation": 56
+    }
+  },
+  "av_by_label": {
+    "non_vulnerable": {
+      "adjacent network": 11,
+      "local": 44,
+      "network": 309,
+      "physical": 1
+    },
+    "vulnerable": {
+      "adjacent network": 8,
+      "local": 21,
+      "network": 335,
+      "physical": 1
+    }
+  },
+  "pr_by_label": {
+    "non_vulnerable": {
+      "high": 64,
+      "low": 150,
+      "none": 151
+    },
+    "vulnerable": {
+      "high": 41,
+      "low": 56,
+      "none": 268
+    }
+  },
+  "ac_by_label": {
+    "non_vulnerable": {
+      "high": 51,
+      "low": 314
+    },
+    "vulnerable": {
+      "high": 25,
+      "low": 340
+    }
+  },
+  "ui_by_label": {
+    "non_vulnerable": {
+      "none": 301,
+      "required": 64
+    },
+    "vulnerable": {
+      "none": 322,
+      "required": 43
+    }
+  },
+  "has_ref_exploit_by_label": {
+    "non_vulnerable": {
+      "0.0": 349,
+      "1.0": 16
+    },
+    "vulnerable": {
+      "0.0": 339,
+      "1.0": 26
+    }
+  },
+  "ref_count_by_label": {
+    "non_vulnerable": {
+      "mean": 2.0,
+      "median": 1.0
+    },
+    "vulnerable": {
+      "mean": 3.5,
+      "median": 2.0
+    }
+  },
+  "single_feature_assoc": [
+    {
+      "feature": "cvss_norm",
+      "auc": 0.726,
+      "strength": 0.451,
+      "p_value": 2.445597540127852e-26,
+      "test": "mann-whitney",
+      "mean_vuln": 0.852,
+      "mean_non": 0.718
+    },
+    {
+      "feature": "severity_ord",
+      "auc": 0.712,
+      "strength": 0.425,
+      "p_value": 5.77673826535958e-26,
+      "test": "mann-whitney",
+      "mean_vuln": 0.834,
+      "mean_non": 0.675
+    },
+    {
+      "feature": "pr_ord",
+      "auc": 0.349,
+      "strength": 0.301,
+      "p_value": 1.8830894889688264e-15,
+      "test": "mann-whitney",
+      "mean_vuln": 0.189,
+      "mean_non": 0.381
+    },
+    {
+      "feature": "ref_count_norm",
+      "auc": 0.638,
+      "strength": 0.276,
+      "p_value": 1.2403442747457572e-11,
+      "test": "mann-whitney",
+      "mean_vuln": 0.165,
+      "mean_non": 0.1
+    },
+    {
+      "feature": "conf_imp",
+      "auc": 0.624,
+      "strength": 0.248,
+      "p_value": 1.0701650114002733e-13,
+      "test": "mann-whitney",
+      "mean_vuln": 0.907,
+      "mean_non": 0.744
+    },
+    {
+      "feature": "desc_len_norm",
+      "auc": 0.383,
+      "strength": 0.233,
+      "p_value": 2.6360096856978504e-08,
+      "test": "mann-whitney",
+      "mean_vuln": 0.659,
+      "mean_non": 0.768
+    },
+    {
+      "feature": "integ_imp",
+      "auc": 0.609,
+      "strength": 0.217,
+      "p_value": 1.5808653455492084e-09,
+      "test": "mann-whitney",
+      "mean_vuln": 0.827,
+      "mean_non": 0.686
+    },
+    {
+      "feature": "avail_imp",
+      "auc": 0.608,
+      "strength": 0.216,
+      "p_value": 8.41498239149728e-09,
+      "test": "mann-whitney",
+      "mean_vuln": 0.715,
+      "mean_non": 0.529
+    },
+    {
+      "feature": "kw_wordpress_plugin",
+      "auc": 0.412,
+      "strength": 0.175,
+      "p_value": 8.413813339246212e-17,
+      "test": "fisher",
+      "mean_vuln": 0.014,
+      "mean_non": 0.189
+    },
+    {
+      "feature": "kw_authenticated",
+      "auc": 0.429,
+      "strength": 0.142,
+      "p_value": 6.124061197244043e-07,
+      "test": "fisher",
+      "mean_vuln": 0.107,
+      "mean_non": 0.249
+    },
+    {
+      "feature": "kw_remote",
+      "auc": 0.551,
+      "strength": 0.101,
+      "p_value": 0.00584428399775059,
+      "test": "fisher",
+      "mean_vuln": 0.425,
+      "mean_non": 0.323
+    },
+    {
+      "feature": "kw_na_through",
+      "auc": 0.456,
+      "strength": 0.088,
+      "p_value": 2.2886332804596775e-10,
+      "test": "fisher",
+      "mean_vuln": 0.0,
+      "mean_non": 0.088
+    },
+    {
+      "feature": "kw_unauthenticated",
+      "auc": 0.538,
+      "strength": 0.077,
+      "p_value": 0.009242092355533426,
+      "test": "fisher",
+      "mean_vuln": 0.219,
+      "mean_non": 0.142
+    },
+    {
+      "feature": "av_ord",
+      "auc": 0.536,
+      "strength": 0.072,
+      "p_value": 0.002628900595257093,
+      "test": "mann-whitney",
+      "mean_vuln": 0.952,
+      "mean_non": 0.907
+    },
+    {
+      "feature": "ac_low",
+      "auc": 0.536,
+      "strength": 0.071,
+      "p_value": 0.002269724560759591,
+      "test": "fisher",
+      "mean_vuln": 0.932,
+      "mean_non": 0.86
+    },
+    {
+      "feature": "ui_required",
+      "auc": 0.471,
+      "strength": 0.058,
+      "p_value": 0.0359932752378844,
+      "test": "fisher",
+      "mean_vuln": 0.118,
+      "mean_non": 0.175
+    },
+    {
+      "feature": "has_ref_patch",
+      "auc": 0.525,
+      "strength": 0.049,
+      "p_value": 0.0023361265611947456,
+      "test": "fisher",
+      "mean_vuln": 0.071,
+      "mean_non": 0.022
+    },
+    {
+      "feature": "has_ref_vendor_advisory",
+      "auc": 0.525,
+      "strength": 0.049,
+      "p_value": 0.129821869836483,
+      "test": "fisher",
+      "mean_vuln": 0.247,
+      "mean_non": 0.197
+    },
+    {
+      "feature": "has_ref_third_party",
+      "auc": 0.519,
+      "strength": 0.038,
+      "p_value": 0.010940774775700537,
+      "test": "fisher",
+      "mean_vuln": 0.058,
+      "mean_non": 0.019
+    },
+    {
+      "feature": "kw_stored",
+      "auc": 0.481,
+      "strength": 0.038,
+      "p_value": 0.010940774775700537,
+      "test": "fisher",
+      "mean_vuln": 0.019,
+      "mean_non": 0.058
+    },
+    {
+      "feature": "has_ref_exploit",
+      "auc": 0.514,
+      "strength": 0.027,
+      "p_value": 0.1518317398211521,
+      "test": "fisher",
+      "mean_vuln": 0.071,
+      "mean_non": 0.044
+    },
+    {
+      "feature": "kw_arbitrary_exec",
+      "auc": 0.492,
+      "strength": 0.016,
+      "p_value": 0.5807823201786224,
+      "test": "fisher",
+      "mean_vuln": 0.121,
+      "mean_non": 0.137
+    },
+    {
+      "feature": "kw_version_range",
+      "auc": 0.508,
+      "strength": 0.016,
+      "p_value": 0.7110237904492535,
+      "test": "fisher",
+      "mean_vuln": 0.485,
+      "mean_non": 0.468
+    },
+    {
+      "feature": "kw_admin",
+      "auc": 0.505,
+      "strength": 0.011,
+      "p_value": 0.7163927736789569,
+      "test": "fisher",
+      "mean_vuln": 0.11,
+      "mean_non": 0.099
+    },
+    {
+      "feature": "kw_reflected",
+      "auc": 0.497,
+      "strength": 0.005,
+      "p_value": 0.6239690707060417,
+      "test": "fisher",
+      "mean_vuln": 0.003,
+      "mean_non": 0.008
+    },
+    {
+      "feature": "cat_sql_injection",
+      "auc": 0.5,
+      "strength": 0.0,
+      "p_value": 1.0,
+      "test": "fisher",
+      "mean_vuln": 0.058,
+      "mean_non": 0.058
+    },
+    {
+      "feature": "cat_cross_site_scripting",
+      "auc": 0.5,
+      "strength": 0.0,
+      "p_value": 1.0,
+      "test": "fisher",
+      "mean_vuln": 0.077,
+      "mean_non": 0.077
+    },
+    {
+      "feature": "cat_path_traversal",
+      "auc": 0.5,
+      "strength": 0.0,
+      "p_value": 1.0,
+      "test": "fisher",
+      "mean_vuln": 0.137,
+      "mean_non": 0.137
+    },
+    {
+      "feature": "cat_access_control_idor",
+      "auc": 0.5,
+      "strength": 0.0,
+      "p_value": 1.0,
+      "test": "fisher",
+      "mean_vuln": 0.134,
+      "mean_non": 0.134
+    },
+    {
+      "feature": "cat_authentication_weakness",
+      "auc": 0.5,
+      "strength": 0.0,
+      "p_value": 1.0,
+      "test": "fisher",
+      "mean_vuln": 0.137,
+      "mean_non": 0.137
+    },
+    {
+      "feature": "cat_command_injection",
+      "auc": 0.5,
+      "strength": 0.0,
+      "p_value": 1.0,
+      "test": "fisher",
+      "mean_vuln": 0.137,
+      "mean_non": 0.137
+    },
+    {
+      "feature": "cat_code_injection",
+      "auc": 0.5,
+      "strength": 0.0,
+      "p_value": 1.0,
+      "test": "fisher",
+      "mean_vuln": 0.093,
+      "mean_non": 0.093
+    },
+    {
+      "feature": "cat_insecure_deserialization",
+      "auc": 0.5,
+      "strength": 0.0,
+      "p_value": 1.0,
+      "test": "fisher",
+      "mean_vuln": 0.137,
+      "mean_non": 0.137
+    },
+    {
+      "feature": "cat_ssrf",
+      "auc": 0.5,
+      "strength": 0.0,
+      "p_value": 1.0,
+      "test": "fisher",
+      "mean_vuln": 0.047,
+      "mean_non": 0.047
+    },
+    {
+      "feature": "cat_unrestricted_file_upload",
+      "auc": 0.5,
+      "strength": 0.0,
+      "p_value": 1.0,
+      "test": "fisher",
+      "mean_vuln": 0.044,
+      "mean_non": 0.044
+    }
+  ],
+  "shortcut_flags": [],
+  "pure_rules": [
+    {
+      "feature": "kw_na_through",
+      "fires_in_vulnerable": 0,
+      "fires_in_non_vulnerable": 32,
+      "implies": "non_vulnerable"
+    }
+  ],
+  "top_terms_vulnerable": [
+    {
+      "term": "issue discovered",
+      "vuln": 21,
+      "non": 0
+    },
+    {
+      "term": "zimbra",
+      "vuln": 12,
+      "non": 0
+    },
+    {
+      "term": "zimbra collaboration",
+      "vuln": 11,
+      "non": 0
+    },
+    {
+      "term": "rce",
+      "vuln": 10,
+      "non": 0
+    },
+    {
+      "term": "zcs",
+      "vuln": 10,
+      "non": 0
+    },
+    {
+      "term": "connect secure",
+      "vuln": 9,
+      "non": 0
+    },
+    {
+      "term": "aware",
+      "vuln": 9,
+      "non": 0
+    },
+    {
+      "term": "remote command",
+      "vuln": 9,
+      "non": 0
+    },
+    {
+      "term": "roundcube",
+      "vuln": 9,
+      "non": 0
+    },
+    {
+      "term": "cgi",
+      "vuln": 17,
+      "non": 1
+    },
+    {
+      "term": "pulse connect",
+      "vuln": 8,
+      "non": 0
+    },
+    {
+      "term": "pulse",
+      "vuln": 8,
+      "non": 0
+    }
+  ],
+  "top_terms_non_vulnerable": [
+    {
+      "term": "wordpress vulnerable",
+      "vuln": 0,
+      "non": 48
+    },
+    {
+      "term": "versions including",
+      "vuln": 0,
+      "non": 47
+    },
+    {
+      "term": "makes",
+      "vuln": 0,
+      "non": 45
+    },
+    {
+      "term": "makes possible",
+      "vuln": 0,
+      "non": 44
+    },
+    {
+      "term": "possible authenticated",
+      "vuln": 0,
+      "non": 27
+    },
+    {
+      "term": "plugin wordpress",
+      "vuln": 2,
+      "non": 49
+    },
+    {
+      "term": "possible unauthenticated",
+      "vuln": 0,
+      "non": 16
+    },
+    {
+      "term": "wordpress",
+      "vuln": 3,
+      "non": 54
+    },
+    {
+      "term": "supplied",
+      "vuln": 1,
+      "non": 28
+    },
+    {
+      "term": "user supplied",
+      "vuln": 1,
+      "non": 27
+    },
+    {
+      "term": "exploit disclosed",
+      "vuln": 0,
+      "non": 13
+    },
+    {
+      "term": "existing",
+      "vuln": 0,
+      "non": 13
+    }
+  ],
+  "baselines": {
+    "majority class": {
+      "cv_acc": 0.5,
+      "cv_acc_sd": 0.0,
+      "cv_f1": 0.0,
+      "cv_auc": 0.5,
+      "val_acc": 0.5,
+      "val_f1": 0.0
+    },
+    "CVSS threshold (stump)": {
+      "cv_acc": 0.667,
+      "cv_acc_sd": 0.029,
+      "cv_f1": 0.591,
+      "cv_auc": 0.667,
+      "val_acc": 0.679,
+      "val_f1": 0.6
+    },
+    "Logistic reg. (structured)": {
+      "cv_acc": 0.708,
+      "cv_acc_sd": 0.039,
+      "cv_f1": 0.706,
+      "cv_auc": 0.775,
+      "val_acc": 0.67,
+      "val_f1": 0.654
+    },
+    "Random forest (structured)": {
+      "cv_acc": 0.72,
+      "cv_acc_sd": 0.037,
+      "cv_f1": 0.711,
+      "cv_auc": 0.799,
+      "val_acc": 0.714,
+      "val_f1": 0.692
+    },
+    "Random forest (all features)": {
+      "cv_acc": 0.766,
+      "cv_acc_sd": 0.03,
+      "cv_f1": 0.764,
+      "cv_auc": 0.848,
+      "val_acc": 0.75,
+      "val_f1": 0.75
+    },
+    "TF-IDF description only": {
+      "cv_acc": 0.77,
+      "cv_acc_sd": 0.028,
+      "cv_f1": 0.774,
+      "cv_auc": 0.859,
+      "val_acc": 0.759,
+      "val_f1": 0.765
+    },
+    "TF-IDF component name only": {
+      "cv_acc": 0.729,
+      "cv_acc_sd": 0.027,
+      "cv_f1": 0.729,
+      "cv_auc": 0.805,
+      "val_acc": 0.759,
+      "val_f1": 0.757
+    }
+  },
+  "ablation_rf_all": {
+    "without cvss": 0.778,
+    "without vector": 0.754,
+    "without refs": 0.756,
+    "without category": 0.755,
+    "without text": 0.72,
+    "text keywords only": 0.687
+  },
+  "rf_importance_top": [
+    {
+      "feature": "cvss_norm",
+      "importance": 0.142
+    },
+    {
+      "feature": "desc_len_norm",
+      "importance": 0.12
+    },
+    {
+      "feature": "ref_count_norm",
+      "importance": 0.1
+    },
+    {
+      "feature": "severity_ord",
+      "importance": 0.073
+    },
+    {
+      "feature": "pr_ord",
+      "importance": 0.072
+    },
+    {
+      "feature": "kw_wordpress_plugin",
+      "importance": 0.058
+    },
+    {
+      "feature": "avail_imp",
+      "importance": 0.035
+    },
+    {
+      "feature": "conf_imp",
+      "importance": 0.032
+    },
+    {
+      "feature": "integ_imp",
+      "importance": 0.031
+    },
+    {
+      "feature": "kw_na_through",
+      "importance": 0.03
+    }
+  ],
+  "tree_rules": "|--- severity_ord <= 0.88\n|   |--- pr_ord <= 0.25\n|   |   |--- cat_cross_site_scripting <= 0.50\n|   |   |   |--- class: non_vulnerable\n|   |   |--- cat_cross_site_scripting >  0.50\n|   |   |   |--- class: vulnerable\n|   |--- pr_ord >  0.25\n|   |   |--- avail_imp <= 0.75\n|   |   |   |--- class: non_vulnerable\n|   |   |--- avail_imp >  0.75\n|   |   |   |--- class: non_vulnerable\n|--- severity_ord >  0.88\n|   |--- ref_count_norm <= 0.08\n|   |   |--- has_ref_vendor_advisory <= 0.50\n|   |   |   |--- class: non_vulnerable\n|   |   |--- has_ref_vendor_advisory >  0.50\n|   |   |   |--- class: vulnerable\n|   |--- ref_count_norm >  0.08\n|   |   |--- ref_count_norm <= 0.18\n|   |   |   |--- class: vulnerable\n|   |   |--- ref_count_norm >  0.18\n|   |   |   |--- class: vulnerable\n",
+  "clusters": [
+    {
+      "cluster": 0,
+      "size": 54,
+      "pct_vulnerable": 48.1,
+      "cvss": 6.34,
+      "pr_none_pct": 50.0,
+      "top_types": {
+        "Cross-Site Scripting": 54
+      }
+    },
+    {
+      "cluster": 1,
+      "size": 267,
+      "pct_vulnerable": 70.8,
+      "cvss": 9.59,
+      "pr_none_pct": 87.6,
+      "top_types": {
+        "Insecure Deserialization": 68,
+        "Authentication Weakness": 53
+      }
+    },
+    {
+      "cluster": 2,
+      "size": 220,
+      "pct_vulnerable": 32.3,
+      "cvss": 6.2,
+      "pr_none_pct": 59.1,
+      "top_types": {
+        "Access Control / IDOR": 65,
+        "Path Traversal": 53
+      }
+    },
+    {
+      "cluster": 3,
+      "size": 189,
+      "pct_vulnerable": 41.8,
+      "cvss": 7.75,
+      "pr_none_pct": 14.8,
+      "top_types": {
+        "Command Injection": 58,
+        "Code Injection": 35
+      }
+    }
+  ]
+}

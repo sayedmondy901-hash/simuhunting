@@ -1,0 +1,731 @@
+case_id,vuln_id,ground_truth,label_basis
+CASE-0001,CVE-2020-8218,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0002,CVE-2022-24682,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0003,CVE-2020-11023,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0004,CVE-2023-29298,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0005,CVE-2022-1575,non_vulnerable,not in CISA KEV; no CISA SSVC exploitation signal
+CASE-0006,CVE-2019-16765,non_vulnerable,not in CISA KEV; no CISA SSVC exploitation signal
+CASE-0007,CVE-2025-23209,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0008,CVE-2019-7609,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0009,CVE-2025-52691,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0010,CVE-2021-27598,non_vulnerable,not in CISA KEV; no CISA SSVC exploitation signal
+CASE-0011,CVE-2022-36966,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0012,CVE-2024-57968,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0013,CVE-2020-5248,non_vulnerable,not in CISA KEV; no CISA SSVC exploitation signal
+CASE-0014,CVE-2022-39352,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0015,CVE-2021-26829,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0016,CVE-2024-30227,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0017,CVE-2023-46805,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0018,CVE-2021-36260,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0019,CVE-2025-6218,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0020,CVE-2022-37912,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0021,CVE-2022-21587,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0022,CVE-2021-22894,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0023,CVE-2023-46748,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0024,CVE-2020-3336,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0025,CVE-2018-6882,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0026,CVE-2025-24200,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0027,CVE-2024-11680,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0028,CVE-2023-32052,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0029,CVE-2023-33246,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0030,CVE-2019-7195,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0031,CVE-2024-0769,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0032,CVE-2021-3040,non_vulnerable,not in CISA KEV; no CISA SSVC exploitation signal
+CASE-0033,CVE-2021-44207,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0034,CVE-2025-9334,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0035,CVE-2022-41082,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0036,CVE-2020-0618,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0037,CVE-2023-38203,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0038,CVE-2021-27103,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0039,CVE-2023-27980,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0040,CVE-2023-3519,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0041,CVE-2024-43573,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0042,CVE-2024-29824,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0043,CVE-2021-41241,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0044,CVE-2019-1783,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0045,CVE-2020-5849,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0046,CVE-2021-20124,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0047,CVE-2019-7256,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0048,CVE-2023-21419,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0049,CVE-2024-21427,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0050,CVE-2023-27351,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0051,CVE-2024-3400,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0052,CVE-2024-39717,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0053,CVE-2021-1436,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0054,CVE-2023-4606,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0055,CVE-2025-24813,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0056,CVE-2023-4192,non_vulnerable,not in CISA KEV; no CISA SSVC exploitation signal
+CASE-0057,CVE-2023-6794,non_vulnerable,not in CISA KEV; no CISA SSVC exploitation signal
+CASE-0058,CVE-2022-39365,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0059,CVE-2025-40551,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0060,CVE-2020-8243,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0061,CVE-2020-3565,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0062,CVE-2020-12271,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0063,CVE-2020-8816,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0064,CVE-2023-47246,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0065,CVE-2023-1929,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0066,CVE-2024-1708,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0067,CVE-2021-31385,non_vulnerable,not in CISA KEV; no CISA SSVC exploitation signal
+CASE-0068,CVE-2021-25297,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0069,CVE-2021-30713,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0070,CVE-2024-25156,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0071,CVE-2023-31143,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0072,CVE-2024-30498,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0073,CVE-2019-0193,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0074,CVE-2025-37164,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0075,CVE-2025-30184,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0076,CVE-2024-57727,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0077,CVE-2021-21985,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0078,CVE-2025-2746,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0079,CVE-2023-47565,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0080,CVE-2021-36380,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0081,CVE-2019-4716,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0082,CVE-2022-41223,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0083,CVE-2018-19949,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0084,CVE-2023-2089,non_vulnerable,not in CISA KEV; no CISA SSVC exploitation signal
+CASE-0085,CVE-2023-43208,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0086,CVE-2023-3998,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0087,CVE-2024-42009,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0088,CVE-2020-15642,non_vulnerable,not in CISA KEV; no CISA SSVC exploitation signal
+CASE-0089,CVE-2022-27926,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0090,CVE-2021-31970,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0091,CVE-2023-27350,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0092,CVE-2020-3580,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0093,CVE-2025-32865,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0094,CVE-2023-0669,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0095,CVE-2019-1888,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0096,CVE-2023-6684,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0097,CVE-2024-2343,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0098,CVE-2021-1477,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0099,CVE-2021-39150,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0100,CVE-2022-30525,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0101,CVE-2021-32532,non_vulnerable,not in CISA KEV; no CISA SSVC exploitation signal
+CASE-0102,CVE-2022-3976,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0103,CVE-2023-37580,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0104,CVE-2025-31047,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0105,CVE-2022-42948,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0106,CVE-2019-20500,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0107,CVE-2024-12356,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0108,CVE-2023-6188,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0109,CVE-2021-32958,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0110,CVE-2025-27920,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0111,CVE-2023-40383,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0112,CVE-2023-6886,non_vulnerable,not in CISA KEV; no CISA SSVC exploitation signal
+CASE-0113,CVE-2022-43416,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0114,CVE-2023-35078,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0115,CVE-2022-3060,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0116,CVE-2024-40711,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0117,CVE-2025-40759,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0118,CVE-2018-15133,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0119,CVE-2022-20657,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0120,CVE-2021-21885,non_vulnerable,not in CISA KEV; no CISA SSVC exploitation signal
+CASE-0121,CVE-2020-2555,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0122,CVE-2021-26855,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0123,CVE-2020-1956,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0124,CVE-2025-33073,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0125,CVE-2021-21526,non_vulnerable,not in CISA KEV; no CISA SSVC exploitation signal
+CASE-0126,CVE-2021-27101,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0127,CVE-2023-4556,non_vulnerable,not in CISA KEV; no CISA SSVC exploitation signal
+CASE-0128,CVE-2025-9738,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0129,CVE-2021-32779,non_vulnerable,not in CISA KEV; no CISA SSVC exploitation signal
+CASE-0130,CVE-2022-41091,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0131,CVE-2020-12501,non_vulnerable,not in CISA KEV; no CISA SSVC exploitation signal
+CASE-0132,CVE-2024-31280,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0133,CVE-2022-39084,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0134,CVE-2024-33933,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0135,CVE-2025-40602,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0136,CVE-2024-57728,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0137,CVE-2023-20889,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0138,CVE-2024-9379,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0139,CVE-2023-2500,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0140,CVE-2019-18187,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0141,CVE-2023-33134,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0142,CVE-2024-21287,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0143,CVE-2021-1497,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0144,CVE-2019-11539,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0145,CVE-2022-30580,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0146,CVE-2025-3487,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0147,CVE-2019-15968,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0148,CVE-2024-21893,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0149,CVE-2025-2105,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0150,CVE-2020-2504,non_vulnerable,not in CISA KEV; no CISA SSVC exploitation signal
+CASE-0151,CVE-2025-61624,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0152,CVE-2023-7193,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0153,CVE-2019-9621,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0154,CVE-2021-33693,non_vulnerable,not in CISA KEV; no CISA SSVC exploitation signal
+CASE-0155,CVE-2023-39294,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0156,CVE-2018-0824,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0157,CVE-2024-8956,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0158,CVE-2022-21445,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0159,CVE-2024-50623,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0160,CVE-2025-32975,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0161,CVE-2020-7247,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0162,CVE-2024-32113,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0163,CVE-2023-24955,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0164,CVE-2025-43197,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0165,CVE-2021-1413,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0166,CVE-2025-12669,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0167,CVE-2025-6205,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0168,CVE-2020-8193,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0169,CVE-2025-11953,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0170,CVE-2021-27017,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0171,CVE-2021-40745,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0172,CVE-2025-24989,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0173,CVE-2021-4365,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0174,CVE-2020-6139,non_vulnerable,not in CISA KEV; no CISA SSVC exploitation signal
+CASE-0175,CVE-2023-38035,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0176,CVE-2024-37499,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0177,CVE-2023-5435,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0178,CVE-2018-10561,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0179,CVE-2025-10035,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0180,CVE-2022-43990,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0181,CVE-2025-27915,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0182,CVE-2025-24016,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0183,CVE-2020-11738,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0184,CVE-2024-44052,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0185,CVE-2019-11510,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0186,CVE-2020-15121,non_vulnerable,not in CISA KEV; no CISA SSVC exploitation signal
+CASE-0187,CVE-2018-1273,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0188,CVE-2025-2749,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0189,CVE-2023-41044,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0190,CVE-2019-3398,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0191,CVE-2021-33044,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0192,CVE-2025-4427,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0193,CVE-2024-6670,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0194,CVE-2020-3187,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0195,CVE-2023-22518,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0196,CVE-2023-38024,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0197,CVE-2024-21006,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0198,CVE-2018-9474,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0199,CVE-2019-16759,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0200,CVE-2021-22899,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0201,CVE-2024-3272,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0202,CVE-2022-33148,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0203,CVE-2018-7841,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0204,CVE-2019-12989,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0205,CVE-2022-41328,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0206,CVE-2021-27878,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0207,CVE-2019-8394,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0208,CVE-2025-58034,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0209,CVE-2023-40044,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0210,CVE-2023-39305,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0211,CVE-2023-4968,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0212,CVE-2025-12445,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0213,CVE-2022-21624,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0214,CVE-2021-20022,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0215,CVE-2021-22502,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0216,CVE-2021-27104,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0217,CVE-2023-23752,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0218,CVE-2022-2757,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0219,CVE-2024-28986,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0220,CVE-2023-22312,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0221,CVE-2021-3493,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0222,CVE-2022-3236,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0223,CVE-2021-43800,non_vulnerable,not in CISA KEV; no CISA SSVC exploitation signal
+CASE-0224,CVE-2021-32834,non_vulnerable,not in CISA KEV; no CISA SSVC exploitation signal
+CASE-0225,CVE-2024-21351,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0226,CVE-2021-39222,non_vulnerable,not in CISA KEV; no CISA SSVC exploitation signal
+CASE-0227,CVE-2021-21975,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0228,CVE-2021-42808,non_vulnerable,not in CISA KEV; no CISA SSVC exploitation signal
+CASE-0229,CVE-2021-21524,non_vulnerable,not in CISA KEV; no CISA SSVC exploitation signal
+CASE-0230,CVE-2025-12174,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0231,CVE-2024-11834,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0232,CVE-2022-37878,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0233,CVE-2023-36702,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0234,CVE-2019-7483,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0235,CVE-2021-22054,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0236,CVE-2025-6795,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0237,CVE-2025-61884,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0238,CVE-2021-34473,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0239,CVE-2022-26143,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0240,CVE-2020-14488,non_vulnerable,not in CISA KEV; no CISA SSVC exploitation signal
+CASE-0241,CVE-2025-27320,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0242,CVE-2024-28995,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0243,CVE-2025-27191,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0244,CVE-2025-23196,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0245,CVE-2023-2325,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0246,CVE-2021-43409,non_vulnerable,not in CISA KEV; no CISA SSVC exploitation signal
+CASE-0247,CVE-2023-33177,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0248,CVE-2025-31631,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0249,CVE-2023-26570,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0250,CVE-2025-6204,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0251,CVE-2024-2796,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0252,CVE-2020-15172,non_vulnerable,not in CISA KEV; no CISA SSVC exploitation signal
+CASE-0253,CVE-2024-41713,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0254,CVE-2021-39935,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0255,CVE-2019-18988,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0256,CVE-2020-25213,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0257,CVE-2024-11120,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0258,CVE-2025-12480,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0259,CVE-2024-20359,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0260,CVE-2018-18809,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0261,CVE-2022-41040,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0262,CVE-2021-32659,non_vulnerable,not in CISA KEV; no CISA SSVC exploitation signal
+CASE-0263,CVE-2024-43328,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0264,CVE-2025-23932,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0265,CVE-2025-3280,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0266,CVE-2023-43551,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0267,CVE-2021-34523,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0268,CVE-2021-43798,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0269,CVE-2020-8644,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0270,CVE-2018-15961,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0271,CVE-2018-14933,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0272,CVE-2024-29963,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0273,CVE-2025-5086,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0274,CVE-2024-38195,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0275,CVE-2021-40444,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0276,CVE-2021-20123,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0277,CVE-2022-2234,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0278,CVE-2022-26925,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0279,CVE-2021-25451,non_vulnerable,not in CISA KEV; no CISA SSVC exploitation signal
+CASE-0280,CVE-2023-5150,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0281,CVE-2023-22774,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0282,CVE-2020-25079,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0283,CVE-2024-30524,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0284,CVE-2024-36268,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0285,CVE-2021-22685,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0286,CVE-2018-2380,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0287,CVE-2018-19943,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0288,CVE-2024-47575,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0289,CVE-2025-6726,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0290,CVE-2024-7694,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0291,CVE-2021-39217,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0292,CVE-2022-39037,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0293,CVE-2023-7059,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0294,CVE-2024-38227,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0295,CVE-2025-6038,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0296,CVE-2021-1143,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0297,CVE-2023-24880,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0298,CVE-2018-4063,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0299,CVE-2022-41656,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0300,CVE-2021-45382,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0301,CVE-2025-25181,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0302,CVE-2023-48788,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0303,CVE-2022-23227,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0304,CVE-2025-66376,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0305,CVE-2022-2440,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0306,CVE-2022-30677,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0307,CVE-2023-38950,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0308,CVE-2023-27532,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0309,CVE-2019-25221,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0310,CVE-2021-27852,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0311,CVE-2020-25223,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0312,CVE-2022-39375,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0313,CVE-2021-3560,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0314,CVE-2019-3396,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0315,CVE-2024-23654,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0316,CVE-2023-41346,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0317,CVE-2023-42477,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0318,CVE-2023-34362,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0319,CVE-2025-41689,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0320,CVE-2020-8515,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0321,CVE-2023-24492,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0322,CVE-2018-5430,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0323,CVE-2021-27876,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0324,CVE-2021-34997,non_vulnerable,not in CISA KEV; no CISA SSVC exploitation signal
+CASE-0325,CVE-2023-22750,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0326,CVE-2024-38094,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0327,CVE-2019-15271,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0328,CVE-2022-41882,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0329,CVE-2023-20118,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0330,CVE-2021-20016,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0331,CVE-2020-9250,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0332,CVE-2022-40274,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0333,CVE-2022-1415,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0334,CVE-2023-7028,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0335,CVE-2023-41804,non_vulnerable,not in CISA KEV; no CISA SSVC exploitation signal
+CASE-0336,CVE-2020-14864,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0337,CVE-2021-4304,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0338,CVE-2021-21863,non_vulnerable,not in CISA KEV; no CISA SSVC exploitation signal
+CASE-0339,CVE-2022-34663,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0340,CVE-2022-23307,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0341,CVE-2023-32315,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0342,CVE-2020-13927,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0343,CVE-2024-57726,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0344,CVE-2018-15959,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0345,CVE-2019-15107,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0346,CVE-2021-1879,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0347,CVE-2025-20362,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0348,CVE-2022-24669,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0349,CVE-2021-42237,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0350,CVE-2025-7374,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0351,CVE-2023-29006,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0352,CVE-2020-15610,non_vulnerable,not in CISA KEV; no CISA SSVC exploitation signal
+CASE-0353,CVE-2024-8267,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0354,CVE-2019-1653,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0355,CVE-2021-27102,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0356,CVE-2025-25171,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0357,CVE-2019-5165,non_vulnerable,not in CISA KEV; no CISA SSVC exploitation signal
+CASE-0358,CVE-2019-12627,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0359,CVE-2023-29492,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0360,CVE-2024-7399,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0361,CVE-2025-42999,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0362,CVE-2024-3980,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0363,CVE-2023-35081,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0364,CVE-2022-23134,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0365,CVE-2020-8196,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0366,CVE-2024-13016,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0367,CVE-2023-2141,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0368,CVE-2023-34192,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0369,CVE-2019-1631,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0370,CVE-2023-1671,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0371,CVE-2022-22947,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0372,CVE-2025-37140,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0373,CVE-2021-41773,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0374,CVE-2022-38421,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0375,CVE-2023-44472,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0376,CVE-2021-27877,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0377,CVE-2024-1165,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0378,CVE-2021-26857,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0379,CVE-2019-1717,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0380,CVE-2025-59287,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0381,CVE-2024-41765,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0382,CVE-2023-41132,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0383,CVE-2024-11003,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0384,CVE-2020-17144,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0385,CVE-2020-35730,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0386,CVE-2018-14667,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0387,CVE-2025-23006,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0388,CVE-2024-6365,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0389,CVE-2020-36193,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0390,CVE-2019-9082,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0391,CVE-2024-27942,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0392,CVE-2024-29029,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0393,CVE-2020-15252,non_vulnerable,not in CISA KEV; no CISA SSVC exploitation signal
+CASE-0394,CVE-2025-2075,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0395,CVE-2021-1543,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0396,CVE-2024-27170,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0397,CVE-2021-42542,non_vulnerable,not in CISA KEV; no CISA SSVC exploitation signal
+CASE-0398,CVE-2021-20023,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0399,CVE-2024-12010,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0400,CVE-2023-42660,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0401,CVE-2025-32432,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0402,CVE-2025-6464,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0403,CVE-2021-33635,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0404,CVE-2019-1818,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0405,CVE-2023-4142,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0406,CVE-2024-27977,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0407,CVE-2025-30889,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0408,CVE-2023-38205,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0409,CVE-2021-25296,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0410,CVE-2025-49704,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0411,CVE-2021-21013,non_vulnerable,not in CISA KEV; no CISA SSVC exploitation signal
+CASE-0412,CVE-2021-33532,non_vulnerable,not in CISA KEV; no CISA SSVC exploitation signal
+CASE-0413,CVE-2020-17463,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0414,CVE-2021-3199,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0415,CVE-2023-27978,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0416,CVE-2021-26086,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0417,CVE-2023-5300,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0418,CVE-2021-27240,non_vulnerable,not in CISA KEV; no CISA SSVC exploitation signal
+CASE-0419,CVE-2022-39197,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0420,CVE-2020-11652,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0421,CVE-2024-37179,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0422,CVE-2023-36800,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0423,CVE-2021-28172,non_vulnerable,not in CISA KEV; no CISA SSVC exploitation signal
+CASE-0424,CVE-2019-18935,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0425,CVE-2025-49113,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0426,CVE-2021-1467,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0427,CVE-2023-25507,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0428,CVE-2019-18426,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0429,CVE-2025-3935,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0430,CVE-2020-13671,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0431,CVE-2024-6796,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0432,CVE-2023-49105,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0433,CVE-2024-53704,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0434,CVE-2024-1758,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0435,CVE-2018-19953,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0436,CVE-2020-5902,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0437,CVE-2020-1606,non_vulnerable,not in CISA KEV; no CISA SSVC exploitation signal
+CASE-0438,CVE-2021-35980,non_vulnerable,not in CISA KEV; no CISA SSVC exploitation signal
+CASE-0439,CVE-2025-32671,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0440,CVE-2022-42699,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0441,CVE-2020-8260,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0442,CVE-2023-44221,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0443,CVE-2023-20867,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0444,CVE-2020-24363,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0445,CVE-2023-42793,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0446,CVE-2023-39236,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0447,CVE-2020-27868,non_vulnerable,not in CISA KEV; no CISA SSVC exploitation signal
+CASE-0448,CVE-2023-4677,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0449,CVE-2024-38472,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0450,CVE-2021-27252,non_vulnerable,not in CISA KEV; no CISA SSVC exploitation signal
+CASE-0451,CVE-2021-4444,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0452,CVE-2022-22965,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0453,CVE-2024-4885,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0454,CVE-2024-43392,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0455,CVE-2025-55177,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0456,CVE-2025-53770,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0457,CVE-2021-30533,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0458,CVE-2018-1000861,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0459,CVE-2021-27860,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0460,CVE-2021-39226,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0461,CVE-2018-14558,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0462,CVE-2020-6126,non_vulnerable,not in CISA KEV; no CISA SSVC exploitation signal
+CASE-0463,CVE-2025-4428,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0464,CVE-2020-6768,non_vulnerable,not in CISA KEV; no CISA SSVC exploitation signal
+CASE-0465,CVE-2022-40684,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0466,CVE-2020-11005,non_vulnerable,not in CISA KEV; no CISA SSVC exploitation signal
+CASE-0467,CVE-2019-7481,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0468,CVE-2019-6340,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0469,CVE-2021-20090,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0470,CVE-2022-43989,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0471,CVE-2024-20767,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0472,CVE-2025-6742,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0473,CVE-2019-16004,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0474,CVE-2025-3853,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0475,CVE-2025-6811,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0476,CVE-2024-21268,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0477,CVE-2021-22986,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0478,CVE-2020-5722,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0479,CVE-2023-43770,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0480,CVE-2022-2695,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0481,CVE-2019-19102,non_vulnerable,not in CISA KEV; no CISA SSVC exploitation signal
+CASE-0482,CVE-2022-26352,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0483,CVE-2025-24865,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0484,CVE-2023-21568,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0485,CVE-2021-43780,non_vulnerable,not in CISA KEV; no CISA SSVC exploitation signal
+CASE-0486,CVE-2024-37428,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0487,CVE-2025-30958,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0488,CVE-2021-22941,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0489,CVE-2021-30657,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0490,CVE-2020-3125,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0491,CVE-2021-23874,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0492,CVE-2022-33316,non_vulnerable,not in CISA KEV; no CISA SSVC exploitation signal
+CASE-0493,CVE-2025-25257,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0494,CVE-2020-29574,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0495,CVE-2023-1826,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0496,CVE-2024-1032,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0497,CVE-2022-33191,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0498,CVE-2023-6526,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0499,CVE-2020-10189,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0500,CVE-2024-49039,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0501,CVE-2022-0543,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0502,CVE-2021-20030,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0503,CVE-2022-23503,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0504,CVE-2022-36962,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0505,CVE-2023-26360,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0506,CVE-2019-20085,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0507,CVE-2021-20028,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0508,CVE-2021-3617,non_vulnerable,not in CISA KEV; no CISA SSVC exploitation signal
+CASE-0509,CVE-2023-31214,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0510,CVE-2024-27348,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0511,CVE-2022-47986,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0512,CVE-2018-4939,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0513,CVE-2023-52163,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0514,CVE-2018-6961,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0515,CVE-2019-7194,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0516,CVE-2021-21343,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0517,CVE-2023-26492,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0518,CVE-2024-45519,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0519,CVE-2020-36639,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0520,CVE-2023-25717,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0521,CVE-2018-15439,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0522,CVE-2024-55591,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0523,CVE-2019-10068,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0524,CVE-2023-21715,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0525,CVE-2021-26611,non_vulnerable,not in CISA KEV; no CISA SSVC exploitation signal
+CASE-0526,CVE-2024-40766,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0527,CVE-2023-5631,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0528,CVE-2025-1770,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0529,CVE-2020-10148,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0530,CVE-2022-31199,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0531,CVE-2025-12171,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0532,CVE-2018-9276,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0533,CVE-2022-1369,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0534,CVE-2019-10152,non_vulnerable,not in CISA KEV; no CISA SSVC exploitation signal
+CASE-0535,CVE-2023-29300,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0536,CVE-2023-21979,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0537,CVE-2021-33552,non_vulnerable,not in CISA KEV; no CISA SSVC exploitation signal
+CASE-0538,CVE-2021-22900,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0539,CVE-2022-22954,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0540,CVE-2024-38856,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0541,CVE-2025-20124,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0542,CVE-2022-33165,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0543,CVE-2018-13293,non_vulnerable,not in CISA KEV; no CISA SSVC exploitation signal
+CASE-0544,CVE-2019-3798,non_vulnerable,not in CISA KEV; no CISA SSVC exploitation signal
+CASE-0545,CVE-2024-6431,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0546,CVE-2024-12514,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0547,CVE-2021-41311,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0548,CVE-2023-36851,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0549,CVE-2020-15609,non_vulnerable,not in CISA KEV; no CISA SSVC exploitation signal
+CASE-0550,CVE-2024-37268,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0551,CVE-2025-3248,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0552,CVE-2020-25638,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0553,CVE-2024-8957,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0554,CVE-2021-39144,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0555,CVE-2025-10679,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0556,CVE-2024-6397,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0557,CVE-2020-1637,non_vulnerable,not in CISA KEV; no CISA SSVC exploitation signal
+CASE-0558,CVE-2022-21549,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0559,CVE-2022-3928,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0560,CVE-2019-16278,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0561,CVE-2022-39198,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0562,CVE-2025-21479,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0563,CVE-2021-37976,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0564,CVE-2024-13652,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0565,CVE-2020-13550,non_vulnerable,not in CISA KEV; no CISA SSVC exploitation signal
+CASE-0566,CVE-2025-25016,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0567,CVE-2020-15098,non_vulnerable,not in CISA KEV; no CISA SSVC exploitation signal
+CASE-0568,CVE-2021-40655,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0569,CVE-2019-1854,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0570,CVE-2020-8657,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0571,CVE-2024-40893,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0572,CVE-2024-1380,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0573,CVE-2021-1585,non_vulnerable,not in CISA KEV; no CISA SSVC exploitation signal
+CASE-0574,CVE-2024-32026,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0575,CVE-2024-4577,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0576,CVE-2020-7796,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0577,CVE-2021-31010,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0578,CVE-2020-27862,non_vulnerable,not in CISA KEV; no CISA SSVC exploitation signal
+CASE-0579,CVE-2024-43957,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0580,CVE-2024-3273,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0581,CVE-2021-40407,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0582,CVE-2020-7381,non_vulnerable,not in CISA KEV; no CISA SSVC exploitation signal
+CASE-0583,CVE-2019-16012,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0584,CVE-2021-4373,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0585,CVE-2021-21973,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0586,CVE-2022-41267,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0587,CVE-2021-28800,non_vulnerable,not in CISA KEV; no CISA SSVC exploitation signal
+CASE-0588,CVE-2022-42492,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0589,CVE-2024-32144,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0590,CVE-2021-39141,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0591,CVE-2023-46604,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0592,CVE-2024-33629,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0593,CVE-2025-31324,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0594,CVE-2024-6047,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0595,CVE-2022-26501,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0596,CVE-2020-7961,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0597,CVE-2023-25914,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0598,CVE-2024-24809,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0599,CVE-2021-44529,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0600,CVE-2024-39648,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0601,CVE-2019-9875,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0602,CVE-2024-34013,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0603,CVE-2019-14892,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0604,CVE-2019-9885,non_vulnerable,not in CISA KEV; no CISA SSVC exploitation signal
+CASE-0605,CVE-2025-31125,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0606,CVE-2020-2506,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0607,CVE-2025-32433,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0608,CVE-2019-7192,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0609,CVE-2021-40438,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0610,CVE-2023-22696,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0611,CVE-2023-38383,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0612,CVE-2023-34347,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0613,CVE-2022-38111,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0614,CVE-2020-8105,non_vulnerable,not in CISA KEV; no CISA SSVC exploitation signal
+CASE-0615,CVE-2019-19006,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0616,CVE-2023-25962,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0617,CVE-2020-36713,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0618,CVE-2020-6287,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0619,CVE-2019-16057,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0620,CVE-2019-16920,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0621,CVE-2023-26359,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0622,CVE-2020-3207,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0623,CVE-2020-4428,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0624,CVE-2022-27537,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0625,CVE-2024-11667,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0626,CVE-2024-38822,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0627,CVE-2023-6851,non_vulnerable,not in CISA KEV; no CISA SSVC exploitation signal
+CASE-0628,CVE-2025-8848,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0629,CVE-2020-3952,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0630,CVE-2024-21410,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0631,CVE-2022-35944,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0632,CVE-2024-2831,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0633,CVE-2022-32578,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0634,CVE-2021-42258,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0635,CVE-2021-35587,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0636,CVE-2021-35464,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0637,CVE-2023-21710,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0638,CVE-2025-7451,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0639,CVE-2022-35845,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0640,CVE-2021-20021,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0641,CVE-2021-26828,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0642,CVE-2021-21311,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0643,CVE-2023-1785,non_vulnerable,not in CISA KEV; no CISA SSVC exploitation signal
+CASE-0644,CVE-2023-34990,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0645,CVE-2025-48700,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0646,CVE-2021-31207,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0647,CVE-2025-21480,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0648,CVE-2020-14366,non_vulnerable,not in CISA KEV; no CISA SSVC exploitation signal
+CASE-0649,CVE-2021-33534,non_vulnerable,not in CISA KEV; no CISA SSVC exploitation signal
+CASE-0650,CVE-2023-24489,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0651,CVE-2019-9978,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0652,CVE-2020-12641,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0653,CVE-2024-7469,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0654,CVE-2023-1389,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0655,CVE-2024-27443,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0656,CVE-2025-59230,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0657,CVE-2025-23826,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0658,CVE-2022-40981,non_vulnerable,not in CISA KEV; no CISA SSVC exploitation signal
+CASE-0659,CVE-2025-26741,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0660,CVE-2025-39485,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0661,CVE-2020-3365,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0662,CVE-2020-3403,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0663,CVE-2025-36085,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0664,CVE-2021-32530,non_vulnerable,not in CISA KEV; no CISA SSVC exploitation signal
+CASE-0665,CVE-2024-1685,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0666,CVE-2020-3339,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0667,CVE-2023-41763,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0668,CVE-2022-39250,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0669,CVE-2018-14847,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0670,CVE-2021-44464,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0671,CVE-2023-7073,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0672,CVE-2023-6557,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0673,CVE-2021-22175,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0674,CVE-2022-35405,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0675,CVE-2025-68461,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0676,CVE-2021-44228,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0677,CVE-2022-24816,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0678,CVE-2022-22963,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0679,CVE-2022-36804,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0680,CVE-2020-4006,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0681,CVE-2019-1805,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0682,CVE-2020-7350,non_vulnerable,not in CISA KEV; no CISA SSVC exploitation signal
+CASE-0683,CVE-2025-9484,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0684,CVE-2023-30840,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0685,CVE-2025-1044,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0686,CVE-2021-1552,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0687,CVE-2019-5591,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0688,CVE-2024-43468,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0689,CVE-2024-9893,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0690,CVE-2021-38116,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0691,CVE-2021-42550,non_vulnerable,not in CISA KEV; no CISA SSVC exploitation signal
+CASE-0692,CVE-2021-44026,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0693,CVE-2021-33045,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0694,CVE-2023-21529,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0695,CVE-2025-26399,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0696,CVE-2022-27600,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0697,CVE-2022-2216,non_vulnerable,not in CISA KEV; no CISA SSVC exploitation signal
+CASE-0698,CVE-2023-40496,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0699,CVE-2024-37383,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0700,CVE-2021-36741,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0701,CVE-2021-1487,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0702,CVE-2023-36846,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0703,CVE-2025-6793,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0704,CVE-2024-8503,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0705,CVE-2023-41089,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0706,CVE-2023-4386,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0707,CVE-2020-5741,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0708,CVE-2023-33176,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0709,CVE-2021-4230,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0710,CVE-2024-44309,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0711,CVE-2025-1510,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0712,CVE-2022-29464,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0713,CVE-2025-41684,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0714,CVE-2021-31474,non_vulnerable,not in CISA KEV; no CISA SSVC exploitation signal
+CASE-0715,CVE-2019-3929,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0716,CVE-2022-44702,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0717,CVE-2020-3212,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0718,CVE-2021-41616,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0719,CVE-2023-49897,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0720,CVE-2020-3241,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0721,CVE-2025-66644,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0722,CVE-2023-6933,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0723,CVE-2023-6548,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0724,CVE-2020-3582,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0725,CVE-2023-5122,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0726,CVE-2020-15422,non_vulnerable,not in CISA KEV; no CISA SSVC exploitation signal
+CASE-0727,CVE-2018-11138,vulnerable,listed in CISA KEV (exploited in the wild)
+CASE-0728,CVE-2025-13592,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0729,CVE-2022-44558,non_vulnerable,not in CISA KEV; CISA SSVC exploitation = none
+CASE-0730,CVE-2019-9874,vulnerable,listed in CISA KEV (exploited in the wild)

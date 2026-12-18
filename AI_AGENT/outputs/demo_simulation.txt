@@ -1,0 +1,40 @@
+==============================================================================
+  CYBER VULNERABILITY HUNTING - DQN AGENT SIMULATION (VALIDATION SPLIT)
+==============================================================================
+Pool Size: 10 cases | Inspection Budget: 5 steps
+
+[Step 1] Inspected Slot 09 -> Case: CASE-062
+         Type: Cross-Site Scripting | Severity: Critical (CVSS 9.0)
+         Component: Synacor Zimbra Collaboration Suite (ZCS)
+         Agent Decision: CLASSIFIED_NON_VULNERABLE | Q-Value: +3.43 (Confidence: 16.4%)
+         Outcome: FN | Step Reward: -3.05
+
+[Step 2] Inspected Slot 04 -> Case: CASE-035
+         Type: Command Injection | Severity: Critical (CVSS 9.8)
+         Component: Zyxel ZyWALL/USG series firmware
+         Agent Decision: CLASSIFIED_NON_VULNERABLE | Q-Value: +3.30 (Confidence: 18.0%)
+         Outcome: FN | Step Reward: -3.05
+
+[Step 3] Inspected Slot 02 -> Case: CASE-005
+         Type: Access Control / IDOR | Severity: Medium (CVSS 5.4)
+         Component: InspiryThemes RealHomes
+         Agent Decision: CLASSIFIED_NON_VULNERABLE | Q-Value: +3.26 (Confidence: 22.2%)
+         Outcome: TN | Step Reward: +2.45
+
+[Step 4] Inspected Slot 00 -> Case: CASE-012
+         Type: Code Injection | Severity: Critical (CVSS 9.8)
+         Component: VMware Workspace ONE Access and Identity Manager
+         Agent Decision: CLASSIFIED_VULNERABLE | Q-Value: +2.77 (Confidence: 21.1%)
+         Outcome: TP | Step Reward: +2.45
+
+[Step 5] Inspected Slot 06 -> Case: CASE-058
+         Type: Authentication Weakness | Severity: Critical (CVSS 10.0)
+         Component: Ivanti EPMM
+         Agent Decision: CLASSIFIED_VULNERABLE | Q-Value: +2.29 (Confidence: 26.1%)
+         Outcome: TP | Step Reward: +2.45
+
+------------------------------------------------------------------------------
+EPISODE FINISHED | Total Reward: +1.25
+Summary -> TP: 2 | TN: 1 | FP: 0 | FN: 2 | Deferred: 0
+Precision: 100.0% | Recall: 50.0%
+==============================================================================

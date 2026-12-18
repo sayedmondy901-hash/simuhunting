@@ -1,0 +1,126 @@
+seed,inspection_budget,slot,case_id,vuln_type,severity,cvss_score,affected_component,action,outcome,reward
+42,2,8,CASE-0167,Access Control / IDOR,Critical,9.1,Dassault Systèmes DELMIA Apriso,classified_vulnerable,TP,2.45
+42,2,7,CASE-0100,Command Injection,Critical,9.8,Zyxel USG FLEX 100(W) firmware,classified_vulnerable,TP,2.45
+123,2,3,CASE-0260,Path Traversal,Critical,9.9,TIBCO Software Inc. TIBCO JasperReports Library,classified_vulnerable,TP,2.45
+123,2,9,CASE-0068,Command Injection,High,8.8,Nagios Nagios XI,classified_vulnerable,TP,2.45
+2024,2,9,CASE-0190,Path Traversal,High,8.8,Atlassian Confluence,classified_vulnerable,TP,2.45
+2024,2,3,CASE-0167,Access Control / IDOR,Critical,9.1,Dassault Systèmes DELMIA Apriso,classified_vulnerable,TP,2.45
+2025,2,5,CASE-0409,Command Injection,High,8.8,Nagios Nagios XI,classified_vulnerable,TP,2.45
+2025,2,9,CASE-0270,Unrestricted File Upload,Critical,9.8,Adobe ColdFusion,classified_vulnerable,TP,2.45
+2026,2,2,CASE-0147,Cross-Site Scripting,Medium,5.4,Cisco Cisco Unified Communications Domain Manager,classified_non_vulnerable,TN,2.45
+2026,2,8,CASE-0270,Unrestricted File Upload,Critical,9.8,Adobe ColdFusion,classified_vulnerable,TP,2.45
+42,5,8,CASE-0167,Access Control / IDOR,Critical,9.1,Dassault Systèmes DELMIA Apriso,classified_vulnerable,TP,2.45
+42,5,1,CASE-0501,Access Control / IDOR,Critical,10.0,Debian redis,classified_vulnerable,TP,2.45
+42,5,7,CASE-0100,Command Injection,Critical,9.8,Zyxel USG FLEX 100(W) firmware,classified_vulnerable,TP,2.45
+42,5,3,CASE-0402,Insecure Deserialization,High,7.5,"wpmudev Forminator Forms – Contact Form, Payment Form & Custom Form Builder",classified_non_vulnerable,TN,2.45
+42,5,9,CASE-0588,Command Injection,Critical,9.8,Siretta QUARTZ-GOLD,classified_vulnerable,FP,-2.55
+123,5,3,CASE-0260,Path Traversal,Critical,9.9,TIBCO Software Inc. TIBCO JasperReports Library,classified_vulnerable,TP,2.45
+123,5,9,CASE-0068,Command Injection,High,8.8,Nagios Nagios XI,classified_vulnerable,TP,2.45
+123,5,6,CASE-0202,SQL Injection,High,8.3,WWBN AVideo,classified_non_vulnerable,TN,2.45
+123,5,4,CASE-0419,Cross-Site Scripting,Medium,6.1,Fortra Cobalt Strike,classified_vulnerable,TP,2.45
+123,5,5,CASE-0381,Path Traversal,Medium,6.5,IBM Engineering Lifecycle Optimization Publishing,classified_non_vulnerable,TN,2.45
+2024,5,9,CASE-0190,Path Traversal,High,8.8,Atlassian Confluence,classified_vulnerable,TP,2.45
+2024,5,3,CASE-0167,Access Control / IDOR,Critical,9.1,Dassault Systèmes DELMIA Apriso,classified_vulnerable,TP,2.45
+2024,5,7,CASE-0616,Cross-Site Scripting,Medium,5.9,Biplob Adhikari Accordion – Multiple Accordion or FAQs Builder,classified_non_vulnerable,TN,2.45
+2024,5,8,CASE-0419,Cross-Site Scripting,Medium,6.1,Fortra Cobalt Strike,classified_vulnerable,TP,2.45
+2024,5,5,CASE-0551,Authentication Weakness,Critical,9.8,langflow-ai langflow,classified_vulnerable,TP,2.45
+2025,5,5,CASE-0409,Command Injection,High,8.8,Nagios Nagios XI,classified_vulnerable,TP,2.45
+2025,5,9,CASE-0270,Unrestricted File Upload,Critical,9.8,Adobe ColdFusion,classified_vulnerable,TP,2.45
+2025,5,7,CASE-0713,Command Injection,High,8.8,Weidmueller IE-SR-2TX-WL,classified_non_vulnerable,TN,2.45
+2025,5,2,CASE-0569,Path Traversal,Medium,4.1,Cisco Cisco Expressway,classified_non_vulnerable,TN,2.45
+2025,5,4,CASE-0638,Command Injection,Critical,9.8,Hgiga iSherlock-maillog-4.5,classified_vulnerable,FP,-2.55
+2026,5,2,CASE-0147,Cross-Site Scripting,Medium,5.4,Cisco Cisco Unified Communications Domain Manager,classified_non_vulnerable,TN,2.45
+2026,5,8,CASE-0270,Unrestricted File Upload,Critical,9.8,Adobe ColdFusion,classified_vulnerable,TP,2.45
+2026,5,3,CASE-0399,Command Injection,High,7.2,Zyxel AX7501-B1 firmware,classified_non_vulnerable,TN,2.45
+2026,5,6,CASE-0087,Cross-Site Scripting,Critical,9.3,Roundcube Webmail,classified_vulnerable,TP,2.45
+2026,5,4,CASE-0551,Authentication Weakness,Critical,9.8,langflow-ai langflow,classified_vulnerable,TP,2.45
+42,8,8,CASE-0167,Access Control / IDOR,Critical,9.1,Dassault Systèmes DELMIA Apriso,classified_vulnerable,TP,2.45
+42,8,1,CASE-0501,Access Control / IDOR,Critical,10.0,Debian redis,classified_vulnerable,TP,2.45
+42,8,7,CASE-0100,Command Injection,Critical,9.8,Zyxel USG FLEX 100(W) firmware,classified_vulnerable,TP,2.45
+42,8,3,CASE-0402,Insecure Deserialization,High,7.5,"wpmudev Forminator Forms – Contact Form, Payment Form & Custom Form Builder",classified_non_vulnerable,TN,2.45
+42,8,9,CASE-0588,Command Injection,Critical,9.8,Siretta QUARTZ-GOLD,classified_vulnerable,FP,-2.55
+42,8,4,CASE-0302,SQL Injection,Critical,9.3,Fortinet FortiClientEMS,classified_non_vulnerable,FN,-3.05
+42,8,0,CASE-0709,Authentication Weakness,Low,3.7,unspecified Airfield Online,classified_non_vulnerable,TN,2.45
+42,8,2,CASE-0099,Insecure Deserialization,High,8.5,x-stream xstream,classified_non_vulnerable,TN,2.45
+123,8,3,CASE-0260,Path Traversal,Critical,9.9,TIBCO Software Inc. TIBCO JasperReports Library,classified_vulnerable,TP,2.45
+123,8,9,CASE-0068,Command Injection,High,8.8,Nagios Nagios XI,classified_vulnerable,TP,2.45
+123,8,6,CASE-0202,SQL Injection,High,8.3,WWBN AVideo,classified_non_vulnerable,TN,2.45
+123,8,8,CASE-0160,Authentication Weakness,Critical,10.0,Quest KACE Systems Management Appliance (SMA),classified_vulnerable,TP,2.45
+123,8,4,CASE-0419,Cross-Site Scripting,Medium,6.1,Fortra Cobalt Strike,classified_vulnerable,TP,2.45
+123,8,5,CASE-0381,Path Traversal,Medium,6.5,IBM Engineering Lifecycle Optimization Publishing,classified_non_vulnerable,TN,2.45
+123,8,0,CASE-0016,Insecure Deserialization,Critical,9.0,INFINITUM FORM Geo Controller,classified_non_vulnerable,TN,2.45
+123,8,2,CASE-0179,Insecure Deserialization,Critical,10.0,Fortra GoAnywhere MFT,classified_non_vulnerable,FN,-3.05
+2024,8,9,CASE-0190,Path Traversal,High,8.8,Atlassian Confluence,classified_vulnerable,TP,2.45
+2024,8,3,CASE-0167,Access Control / IDOR,Critical,9.1,Dassault Systèmes DELMIA Apriso,classified_vulnerable,TP,2.45
+2024,8,7,CASE-0616,Cross-Site Scripting,Medium,5.9,Biplob Adhikari Accordion – Multiple Accordion or FAQs Builder,classified_non_vulnerable,TN,2.45
+2024,8,8,CASE-0419,Cross-Site Scripting,Medium,6.1,Fortra Cobalt Strike,classified_vulnerable,TP,2.45
+2024,8,5,CASE-0551,Authentication Weakness,Critical,9.8,langflow-ai langflow,classified_vulnerable,TP,2.45
+2024,8,6,CASE-0725,SSRF,Medium,5.0,Grafana grafana-csv-datasource,classified_non_vulnerable,TN,2.45
+2024,8,2,CASE-0635,Insecure Deserialization,Critical,9.8,Oracle Corporation Access Manager,classified_non_vulnerable,FN,-3.05
+2024,8,4,CASE-0706,Insecure Deserialization,High,8.1,wpdevteam Essential Blocks Pro,classified_non_vulnerable,TN,2.45
+2025,8,5,CASE-0409,Command Injection,High,8.8,Nagios Nagios XI,classified_vulnerable,TP,2.45
+2025,8,9,CASE-0270,Unrestricted File Upload,Critical,9.8,Adobe ColdFusion,classified_vulnerable,TP,2.45
+2025,8,7,CASE-0713,Command Injection,High,8.8,Weidmueller IE-SR-2TX-WL,classified_non_vulnerable,TN,2.45
+2025,8,2,CASE-0569,Path Traversal,Medium,4.1,Cisco Cisco Expressway,classified_non_vulnerable,TN,2.45
+2025,8,6,CASE-0671,SSRF,Medium,6.4,themeisle Auto Featured Image (Auto Post Thumbnail),classified_non_vulnerable,TN,2.45
+2025,8,4,CASE-0638,Command Injection,Critical,9.8,Hgiga iSherlock-maillog-4.5,classified_vulnerable,FP,-2.55
+2025,8,0,CASE-0538,Code Injection,High,7.2,Pulse Secure Secure,classified_non_vulnerable,FN,-3.05
+2025,8,1,CASE-0643,SQL Injection,Medium,6.3,SourceCodester Earnings and Expense Tracker App,classified_non_vulnerable,TN,2.45
+2026,8,2,CASE-0147,Cross-Site Scripting,Medium,5.4,Cisco Cisco Unified Communications Domain Manager,classified_non_vulnerable,TN,2.45
+2026,8,3,CASE-0399,Command Injection,High,7.2,Zyxel AX7501-B1 firmware,classified_non_vulnerable,TN,2.45
+2026,8,8,CASE-0270,Unrestricted File Upload,Critical,9.8,Adobe ColdFusion,classified_vulnerable,TP,2.45
+2026,8,6,CASE-0087,Cross-Site Scripting,Critical,9.3,Roundcube Webmail,classified_vulnerable,TP,2.45
+2026,8,4,CASE-0551,Authentication Weakness,Critical,9.8,langflow-ai langflow,classified_vulnerable,TP,2.45
+2026,8,7,CASE-0328,Code Injection,Medium,6.6,nextcloud security-advisories,classified_non_vulnerable,TN,2.45
+2026,8,1,CASE-0725,SSRF,Medium,5.0,Grafana grafana-csv-datasource,classified_non_vulnerable,TN,2.45
+2026,8,0,CASE-0038,SSRF,Critical,9.8,Accellion FTA,classified_non_vulnerable,FN,-3.05
+42,10,8,CASE-0167,Access Control / IDOR,Critical,9.1,Dassault Systèmes DELMIA Apriso,classified_vulnerable,TP,2.45
+42,10,1,CASE-0501,Access Control / IDOR,Critical,10.0,Debian redis,classified_vulnerable,TP,2.45
+42,10,7,CASE-0100,Command Injection,Critical,9.8,Zyxel USG FLEX 100(W) firmware,classified_vulnerable,TP,2.45
+42,10,3,CASE-0402,Insecure Deserialization,High,7.5,"wpmudev Forminator Forms – Contact Form, Payment Form & Custom Form Builder",classified_non_vulnerable,TN,2.45
+42,10,6,CASE-0474,Access Control / IDOR,Medium,6.5,eoxia WPshop 2 – E-Commerce,classified_vulnerable,FP,-2.55
+42,10,9,CASE-0588,Command Injection,Critical,9.8,Siretta QUARTZ-GOLD,classified_vulnerable,FP,-2.55
+42,10,4,CASE-0302,SQL Injection,Critical,9.3,Fortinet FortiClientEMS,classified_non_vulnerable,FN,-3.05
+42,10,0,CASE-0709,Authentication Weakness,Low,3.7,unspecified Airfield Online,classified_non_vulnerable,TN,2.45
+42,10,2,CASE-0099,Insecure Deserialization,High,8.5,x-stream xstream,classified_non_vulnerable,TN,2.45
+42,10,5,CASE-0679,Command Injection,High,8.8,Atlassian Bitbucket Server,deferred,DEFERRED,-0.2
+123,10,3,CASE-0260,Path Traversal,Critical,9.9,TIBCO Software Inc. TIBCO JasperReports Library,classified_vulnerable,TP,2.45
+123,10,9,CASE-0068,Command Injection,High,8.8,Nagios Nagios XI,classified_vulnerable,TP,2.45
+123,10,6,CASE-0202,SQL Injection,High,8.3,WWBN AVideo,classified_non_vulnerable,TN,2.45
+123,10,8,CASE-0160,Authentication Weakness,Critical,10.0,Quest KACE Systems Management Appliance (SMA),classified_vulnerable,TP,2.45
+123,10,4,CASE-0419,Cross-Site Scripting,Medium,6.1,Fortra Cobalt Strike,classified_vulnerable,TP,2.45
+123,10,5,CASE-0381,Path Traversal,Medium,6.5,IBM Engineering Lifecycle Optimization Publishing,classified_non_vulnerable,TN,2.45
+123,10,7,CASE-0154,Code Injection,Medium,5.7,SAP SE SAP Cloud Connector,classified_vulnerable,FP,-2.55
+123,10,0,CASE-0016,Insecure Deserialization,Critical,9.0,INFINITUM FORM Geo Controller,classified_non_vulnerable,TN,2.45
+123,10,2,CASE-0179,Insecure Deserialization,Critical,10.0,Fortra GoAnywhere MFT,classified_non_vulnerable,FN,-3.05
+123,10,1,CASE-0614,Command Injection,Critical,9.6,Abode iota All-In-One Security Kit,classified_vulnerable,FP,-2.55
+2024,10,9,CASE-0190,Path Traversal,High,8.8,Atlassian Confluence,classified_vulnerable,TP,2.45
+2024,10,3,CASE-0167,Access Control / IDOR,Critical,9.1,Dassault Systèmes DELMIA Apriso,classified_vulnerable,TP,2.45
+2024,10,7,CASE-0616,Cross-Site Scripting,Medium,5.9,Biplob Adhikari Accordion – Multiple Accordion or FAQs Builder,classified_non_vulnerable,TN,2.45
+2024,10,1,CASE-0235,SSRF,High,7.5,VMware Workspace ONE UEM console,classified_vulnerable,TP,2.45
+2024,10,8,CASE-0419,Cross-Site Scripting,Medium,6.1,Fortra Cobalt Strike,classified_vulnerable,TP,2.45
+2024,10,5,CASE-0551,Authentication Weakness,Critical,9.8,langflow-ai langflow,classified_vulnerable,TP,2.45
+2024,10,6,CASE-0725,SSRF,Medium,5.0,Grafana grafana-csv-datasource,classified_non_vulnerable,TN,2.45
+2024,10,2,CASE-0635,Insecure Deserialization,Critical,9.8,Oracle Corporation Access Manager,classified_non_vulnerable,FN,-3.05
+2024,10,4,CASE-0706,Insecure Deserialization,High,8.1,wpdevteam Essential Blocks Pro,classified_non_vulnerable,TN,2.45
+2024,10,0,CASE-0099,Insecure Deserialization,High,8.5,x-stream xstream,classified_non_vulnerable,TN,2.45
+2025,10,5,CASE-0409,Command Injection,High,8.8,Nagios Nagios XI,classified_vulnerable,TP,2.45
+2025,10,9,CASE-0270,Unrestricted File Upload,Critical,9.8,Adobe ColdFusion,classified_vulnerable,TP,2.45
+2025,10,2,CASE-0569,Path Traversal,Medium,4.1,Cisco Cisco Expressway,classified_non_vulnerable,TN,2.45
+2025,10,7,CASE-0713,Command Injection,High,8.8,Weidmueller IE-SR-2TX-WL,classified_non_vulnerable,TN,2.45
+2025,10,6,CASE-0671,SSRF,Medium,6.4,themeisle Auto Featured Image (Auto Post Thumbnail),classified_non_vulnerable,TN,2.45
+2025,10,4,CASE-0638,Command Injection,Critical,9.8,Hgiga iSherlock-maillog-4.5,classified_vulnerable,FP,-2.55
+2025,10,0,CASE-0538,Code Injection,High,7.2,Pulse Secure Secure,classified_non_vulnerable,FN,-3.05
+2025,10,1,CASE-0643,SQL Injection,Medium,6.3,SourceCodester Earnings and Expense Tracker App,classified_non_vulnerable,TN,2.45
+2025,10,3,CASE-0588,Command Injection,Critical,9.8,Siretta QUARTZ-GOLD,classified_vulnerable,FP,-2.55
+2025,10,8,CASE-0302,SQL Injection,Critical,9.3,Fortinet FortiClientEMS,classified_non_vulnerable,FN,-3.05
+2026,10,2,CASE-0147,Cross-Site Scripting,Medium,5.4,Cisco Cisco Unified Communications Domain Manager,classified_non_vulnerable,TN,2.45
+2026,10,3,CASE-0399,Command Injection,High,7.2,Zyxel AX7501-B1 firmware,classified_non_vulnerable,TN,2.45
+2026,10,8,CASE-0270,Unrestricted File Upload,Critical,9.8,Adobe ColdFusion,classified_vulnerable,TP,2.45
+2026,10,6,CASE-0087,Cross-Site Scripting,Critical,9.3,Roundcube Webmail,classified_vulnerable,TP,2.45
+2026,10,4,CASE-0551,Authentication Weakness,Critical,9.8,langflow-ai langflow,classified_vulnerable,TP,2.45
+2026,10,7,CASE-0328,Code Injection,Medium,6.6,nextcloud security-advisories,classified_non_vulnerable,TN,2.45
+2026,10,1,CASE-0725,SSRF,Medium,5.0,Grafana grafana-csv-datasource,classified_non_vulnerable,TN,2.45
+2026,10,0,CASE-0038,SSRF,Critical,9.8,Accellion FTA,classified_non_vulnerable,FN,-3.05
+2026,10,9,CASE-0440,Code Injection,Critical,9.1,"WPecommerce, Alexanderfoxc Easy WP SMTP",classified_non_vulnerable,TN,2.45
+2026,10,5,CASE-0269,Code Injection,Critical,9.8,PlaySMS PlaySMS,classified_non_vulnerable,FN,-3.05

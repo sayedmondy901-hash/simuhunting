@@ -1,0 +1,5 @@
+severity,non_vulnerable,vulnerable
+Low,2,1
+Medium,22,6
+High,15,14
+Critical,17,35

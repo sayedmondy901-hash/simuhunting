@@ -1,0 +1,381 @@
+{
+    "validation_episodes": 250,
+    "number_of_checkpoints": 20,
+    "results": [
+        {
+            "checkpoint": "dqn_episode_100.pt",
+            "episodes_trained": 100,
+            "accuracy": 0.692,
+            "precision": 0.7234567901234568,
+            "recall": 0.5176678445229682,
+            "f1_score": 0.6035015447991761,
+            "average_episode_reward": 4.004000000000088,
+            "classified": 1250,
+            "deferred": 0,
+            "counts": {
+                "TP": 293,
+                "TN": 572,
+                "FP": 112,
+                "FN": 273
+            }
+        },
+        {
+            "checkpoint": "dqn_episode_200.pt",
+            "episodes_trained": 200,
+            "accuracy": 0.7152,
+            "precision": 0.762532981530343,
+            "recall": 0.5207207207207207,
+            "f1_score": 0.6188436830835118,
+            "average_episode_reward": 4.598000000000099,
+            "classified": 1250,
+            "deferred": 0,
+            "counts": {
+                "TP": 289,
+                "TN": 605,
+                "FP": 90,
+                "FN": 266
+            }
+        },
+        {
+            "checkpoint": "dqn_episode_300.pt",
+            "episodes_trained": 300,
+            "accuracy": 0.7192,
+            "precision": 0.7544303797468355,
+            "recall": 0.5398550724637681,
+            "f1_score": 0.6293558606124604,
+            "average_episode_reward": 4.7220000000001106,
+            "classified": 1250,
+            "deferred": 0,
+            "counts": {
+                "TP": 298,
+                "TN": 601,
+                "FP": 97,
+                "FN": 254
+            }
+        },
+        {
+            "checkpoint": "dqn_episode_400.pt",
+            "episodes_trained": 400,
+            "accuracy": 0.748,
+            "precision": 0.7692307692307693,
+            "recall": 0.7221350078492935,
+            "f1_score": 0.7449392712550608,
+            "average_episode_reward": 5.596000000000133,
+            "classified": 1250,
+            "deferred": 0,
+            "counts": {
+                "TP": 460,
+                "TN": 475,
+                "FP": 138,
+                "FN": 177
+            }
+        },
+        {
+            "checkpoint": "dqn_episode_500.pt",
+            "episodes_trained": 500,
+            "accuracy": 0.7792,
+            "precision": 0.7941176470588235,
+            "recall": 0.7641509433962265,
+            "f1_score": 0.7788461538461539,
+            "average_episode_reward": 6.430000000000143,
+            "classified": 1250,
+            "deferred": 0,
+            "counts": {
+                "TP": 486,
+                "TN": 488,
+                "FP": 126,
+                "FN": 150
+            }
+        },
+        {
+            "checkpoint": "dqn_episode_600.pt",
+            "episodes_trained": 600,
+            "accuracy": 0.7456,
+            "precision": 0.801255230125523,
+            "recall": 0.6320132013201321,
+            "f1_score": 0.7066420664206642,
+            "average_episode_reward": 5.44400000000012,
+            "classified": 1250,
+            "deferred": 0,
+            "counts": {
+                "TP": 383,
+                "TN": 549,
+                "FP": 95,
+                "FN": 223
+            }
+        },
+        {
+            "checkpoint": "dqn_episode_700.pt",
+            "episodes_trained": 700,
+            "accuracy": 0.7224,
+            "precision": 0.7847082494969819,
+            "recall": 0.6190476190476191,
+            "f1_score": 0.6921029281277729,
+            "average_episode_reward": 4.830000000000115,
+            "classified": 1250,
+            "deferred": 0,
+            "counts": {
+                "TP": 390,
+                "TN": 513,
+                "FP": 107,
+                "FN": 240
+            }
+        },
+        {
+            "checkpoint": "dqn_episode_800.pt",
+            "episodes_trained": 800,
+            "accuracy": 0.708,
+            "precision": 0.7979002624671916,
+            "recall": 0.5135135135135135,
+            "f1_score": 0.6248715313463515,
+            "average_episode_reward": 4.374000000000096,
+            "classified": 1250,
+            "deferred": 0,
+            "counts": {
+                "TP": 304,
+                "TN": 581,
+                "FP": 77,
+                "FN": 288
+            }
+        },
+        {
+            "checkpoint": "dqn_episode_900.pt",
+            "episodes_trained": 900,
+            "accuracy": 0.7288,
+            "precision": 0.7158469945355191,
+            "recall": 0.6822916666666666,
+            "f1_score": 0.6986666666666667,
+            "average_episode_reward": 5.104000000000114,
+            "classified": 1250,
+            "deferred": 0,
+            "counts": {
+                "TP": 393,
+                "TN": 518,
+                "FP": 156,
+                "FN": 183
+            }
+        },
+        {
+            "checkpoint": "dqn_episode_1000.pt",
+            "episodes_trained": 1000,
+            "accuracy": 0.7256,
+            "precision": 0.7419928825622776,
+            "recall": 0.6780487804878049,
+            "f1_score": 0.7085811384876806,
+            "average_episode_reward": 4.994000000000113,
+            "classified": 1250,
+            "deferred": 0,
+            "counts": {
+                "TP": 417,
+                "TN": 490,
+                "FP": 145,
+                "FN": 198
+            }
+        },
+        {
+            "checkpoint": "dqn_episode_1100.pt",
+            "episodes_trained": 1100,
+            "accuracy": 0.7248,
+            "precision": 0.766859344894027,
+            "recall": 0.6409017713365539,
+            "f1_score": 0.6982456140350877,
+            "average_episode_reward": 4.924000000000108,
+            "classified": 1250,
+            "deferred": 0,
+            "counts": {
+                "TP": 398,
+                "TN": 508,
+                "FP": 121,
+                "FN": 223
+            }
+        },
+        {
+            "checkpoint": "dqn_episode_1200.pt",
+            "episodes_trained": 1200,
+            "accuracy": 0.732,
+            "precision": 0.7588652482269503,
+            "recall": 0.5794223826714802,
+            "f1_score": 0.6571136131013307,
+            "average_episode_reward": 5.084000000000115,
+            "classified": 1250,
+            "deferred": 0,
+            "counts": {
+                "TP": 321,
+                "TN": 594,
+                "FP": 102,
+                "FN": 233
+            }
+        },
+        {
+            "checkpoint": "dqn_episode_1300.pt",
+            "episodes_trained": 1300,
+            "accuracy": 0.7256,
+            "precision": 0.7135325131810193,
+            "recall": 0.6928327645051194,
+            "f1_score": 0.703030303030303,
+            "average_episode_reward": 5.030000000000113,
+            "classified": 1250,
+            "deferred": 0,
+            "counts": {
+                "TP": 406,
+                "TN": 501,
+                "FP": 163,
+                "FN": 180
+            }
+        },
+        {
+            "checkpoint": "dqn_episode_1400.pt",
+            "episodes_trained": 1400,
+            "accuracy": 0.692,
+            "precision": 0.7304964539007093,
+            "recall": 0.6387596899224807,
+            "f1_score": 0.6815550041356493,
+            "average_episode_reward": 4.0840000000000884,
+            "classified": 1250,
+            "deferred": 0,
+            "counts": {
+                "TP": 412,
+                "TN": 453,
+                "FP": 152,
+                "FN": 233
+            }
+        },
+        {
+            "checkpoint": "dqn_episode_1500.pt",
+            "episodes_trained": 1500,
+            "accuracy": 0.7328,
+            "precision": 0.6785714285714286,
+            "recall": 0.7116104868913857,
+            "f1_score": 0.6946983546617916,
+            "average_episode_reward": 5.262000000000112,
+            "classified": 1250,
+            "deferred": 0,
+            "counts": {
+                "TP": 380,
+                "TN": 536,
+                "FP": 180,
+                "FN": 154
+            }
+        },
+        {
+            "checkpoint": "dqn_episode_1600.pt",
+            "episodes_trained": 1600,
+            "accuracy": 0.7192,
+            "precision": 0.6937590711175616,
+            "recall": 0.7734627831715211,
+            "f1_score": 0.7314460596786534,
+            "average_episode_reward": 4.950000000000111,
+            "classified": 1250,
+            "deferred": 0,
+            "counts": {
+                "TP": 478,
+                "TN": 421,
+                "FP": 211,
+                "FN": 140
+            }
+        },
+        {
+            "checkpoint": "dqn_episode_1700.pt",
+            "episodes_trained": 1700,
+            "accuracy": 0.7256,
+            "precision": 0.7387755102040816,
+            "recall": 0.6273830155979203,
+            "f1_score": 0.6785379568884724,
+            "average_episode_reward": 4.960000000000112,
+            "classified": 1250,
+            "deferred": 0,
+            "counts": {
+                "TP": 362,
+                "TN": 545,
+                "FP": 128,
+                "FN": 215
+            }
+        },
+        {
+            "checkpoint": "dqn_episode_1800.pt",
+            "episodes_trained": 1800,
+            "accuracy": 0.7064,
+            "precision": 0.7161572052401747,
+            "recall": 0.5805309734513274,
+            "f1_score": 0.6412512218963832,
+            "average_episode_reward": 4.4360000000000985,
+            "classified": 1250,
+            "deferred": 0,
+            "counts": {
+                "TP": 328,
+                "TN": 555,
+                "FP": 130,
+                "FN": 237
+            }
+        },
+        {
+            "checkpoint": "dqn_episode_1900.pt",
+            "episodes_trained": 1900,
+            "accuracy": 0.7272,
+            "precision": 0.7571701720841301,
+            "recall": 0.6491803278688525,
+            "f1_score": 0.6990291262135923,
+            "average_episode_reward": 5.002000000000121,
+            "classified": 1250,
+            "deferred": 0,
+            "counts": {
+                "TP": 396,
+                "TN": 513,
+                "FP": 127,
+                "FN": 214
+            }
+        },
+        {
+            "checkpoint": "dqn_episode_2000.pt",
+            "episodes_trained": 2000,
+            "accuracy": 0.7168,
+            "precision": 0.7231040564373897,
+            "recall": 0.6754530477759473,
+            "f1_score": 0.6984667802385008,
+            "average_episode_reward": 4.776000000000107,
+            "classified": 1250,
+            "deferred": 0,
+            "counts": {
+                "TP": 410,
+                "TN": 486,
+                "FP": 157,
+                "FN": 197
+            }
+        }
+    ],
+    "best_accuracy_checkpoint": {
+        "checkpoint": "dqn_episode_500.pt",
+        "episodes_trained": 500,
+        "accuracy": 0.7792,
+        "precision": 0.7941176470588235,
+        "recall": 0.7641509433962265,
+        "f1_score": 0.7788461538461539,
+        "average_episode_reward": 6.430000000000143,
+        "classified": 1250,
+        "deferred": 0,
+        "counts": {
+            "TP": 486,
+            "TN": 488,
+            "FP": 126,
+            "FN": 150
+        }
+    },
+    "best_f1_checkpoint": {
+        "checkpoint": "dqn_episode_500.pt",
+        "episodes_trained": 500,
+        "accuracy": 0.7792,
+        "precision": 0.7941176470588235,
+        "recall": 0.7641509433962265,
+        "f1_score": 0.7788461538461539,
+        "average_episode_reward": 6.430000000000143,
+        "classified": 1250,
+        "deferred": 0,
+        "counts": {
+            "TP": 486,
+            "TN": 488,
+            "FP": 126,
+            "FN": 150
+        }
+    },
+    "metric_scope": "Classification metrics use classified candidate exposures only."
+}
